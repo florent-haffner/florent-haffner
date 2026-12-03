@@ -8,6 +8,12 @@ I build machine learning systems that hold up outside the notebook: grounded, ev
 - 🎓 **PhD** — CentraleSupélec / Université Paris-Saclay, prepared at IFP Energies nouvelles (2022–2025): deep learning for near-infrared spectroscopy and time series, uncertainty quantification under distribution shift, explainable AI.
 - 🏭 **Before** — Data Scientist / ML Engineer at Arkema: forecasting and anomaly detection on industrial IoT data, production pipelines on AWS.
 
+## Projects
+
+- **[Marge](https://github.com/florent-haffner/Marge)** — fast disk space analyzer for macOS, Linux and Windows,
+  written in Rust: maps folders, disks and network shares, suggests savings (video re-encoding, duplicates, caches)
+  and cleans up safely · [Download](https://github.com/florent-haffner/Marge/releases/latest)
+
 ## Research
 
 | Year | Work | Code |
