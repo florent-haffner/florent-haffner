@@ -10,6 +10,11 @@ I build machine learning systems that hold up outside the notebook: grounded, ev
 
 ## Projects
 
+- **[Financial Assistant](https://github.com/florent-haffner/financial-assistant)** — private wealth assistant, 100%
+  local by default: local LLMs (Ollama) touch the data, an optional Claude orchestrator plans without ever seeing it.
+  Reliability and privacy measured, not assumed: a leak red-team (277 trap questions, 0% leaks on what users naturally
+  type), a grounding eval (93% of checkable claims supported by their cited source) and an abstention eval
+  (0% hallucination on unanswerable questions)
 - **[Marge](https://github.com/florent-haffner/Marge)** — fast disk space analyzer for macOS, Linux and Windows,
   written in Rust: maps folders, disks and network shares, suggests savings (video re-encoding, duplicates, caches)
   and cleans up safely · [Download](https://github.com/florent-haffner/Marge/releases/latest)
