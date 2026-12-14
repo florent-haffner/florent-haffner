@@ -13,6 +13,10 @@ I build machine learning systems that hold up outside the notebook: grounded, ev
 - **[Marge](https://github.com/florent-haffner/Marge)** — fast disk space analyzer for macOS, Linux and Windows,
   written in Rust: maps folders, disks and network shares, suggests savings (video re-encoding, duplicates, caches)
   and cleans up safely · [Download](https://github.com/florent-haffner/Marge/releases/latest)
+- **[PhotoSift](https://github.com/florent-haffner/photosift)** — desktop app for macOS, Windows and Linux, written in
+  Rust, to tidy up a large photo library: backs it up, sorts it by date and sets aside screenshots, blurry shots and
+  duplicates; a local image model on the GPU settles the obvious cases, Claude looks at the rest, and nothing moves
+  before you review it
 
 ## Research
 
