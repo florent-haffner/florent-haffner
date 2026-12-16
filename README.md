@@ -20,6 +20,10 @@ I build machine learning systems that hold up outside the notebook: grounded, ev
 - **[Cadence](https://github.com/florent-haffner/cadence)** — local dashboard of personal projects, written in
   Python: pace, plan progress, code size and technologies read from each project's git history, plus an execution
   queue that runs long jobs (evaluations, LLM inference, benchmarks) at night and tracks model token spending
+- **[metrion](https://github.com/florent-haffner/metrion)** — command-line tool, written in Rust, that tells whether a
+  codebase's architecture fits the project's stage, from proof of concept to production: under-engineered,
+  over-engineered or just right; deterministic rules on Python, Rust, TypeScript and Swift code, each verdict pointing
+  at the file and line behind it, with a JSON output for CI and coding agents
 
 ## Research
 
