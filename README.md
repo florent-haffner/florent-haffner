@@ -17,6 +17,9 @@ I build machine learning systems that hold up outside the notebook: grounded, ev
   Rust, to tidy up a large photo library: backs it up, sorts it by date and sets aside screenshots, blurry shots and
   duplicates; a local image model on the GPU settles the obvious cases, Claude looks at the rest, and nothing moves
   before you review it
+- **[Cadence](https://github.com/florent-haffner/cadence)** — local dashboard of personal projects, written in
+  Python: pace, plan progress, code size and technologies read from each project's git history, plus an execution
+  queue that runs long jobs (evaluations, LLM inference, benchmarks) at night and tracks model token spending
 
 ## Research
 
